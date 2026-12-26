@@ -1,0 +1,36 @@
+# ---------- Python (backend) ----------
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Node.js / Next.js (frontend) ----------
+node_modules/
+.next/
+out/
+.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+# ---------- YOLO model weights ----------
+*.pt
+*.onnx
+
+# ---------- Videos (uploaded and processed) ----------
+backend/uploads/
+backend/outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ---------- Editor / OS ----------
+.vscode/
+.DS_Store
+Thumbs.db
