@@ -1,0 +1,17 @@
+# Web API framework
+fastapi
+
+# Server that runs the FastAPI app
+uvicorn[standard]
+
+# Needed by FastAPI to receive uploaded video files
+python-multipart
+
+# YOLO object detection (also installs PyTorch and OpenCV)
+ultralytics
+
+# Video reading and writing
+opencv-python
+
+# Testing
+pytest
